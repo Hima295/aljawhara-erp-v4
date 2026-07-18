@@ -1,0 +1,6 @@
+{
+  "name": "Automotive Spare Parts ERP",
+  "description": "Enterprise Edition Automotive Spare Parts ERP with pricing, inventory intelligence, multi-currency engine, and spreadsheet simulation optimized for Sudan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
