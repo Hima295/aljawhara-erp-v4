@@ -872,8 +872,8 @@ export const ERPNextIntegration: React.FC<ERPNextIntegrationProps> = ({ isRtl })
             status: 'failed',
             messageEn: 'Authentication Failed. Bearer API key missing or blank.',
             messageAr: 'فشل التحقق الأمني. رمز التفويض ومفتاح واجهة التطبيقات مفقود.',
-            solutionEn: 'Ensure to input valid API credentials or use the Pre-fill Sandbox button.',
-            solutionAr: 'تأكد من إدخال مفتاح واجهة صالح أو انقر على زر تعبئة ديمو Sandbox التجريبي.'
+            solutionEn: 'Ensure to input valid API credentials or use the reset action to restore the blank connection form.',
+            solutionAr: 'تأكد من إدخال مفتاح واجهة صالح أو استخدم زر إعادة التعيين لاستعادة نموذج الاتصال الفارغ.'
           } : s));
         }
       } else if (step.id === 'rest') {
